@@ -32,4 +32,4 @@ PanicButton is a **client-side academic clarity tool** that converts syllabus PD
 - [Calendar Export (ICS)](Calendar-Export-ICS)
 - [Demo & Testing](Demo--Testing)
 - [Contributing](Contributing)
-- [Progress & Roadmap](Progress--Roadmap)
+- [Design Plan](Design)
